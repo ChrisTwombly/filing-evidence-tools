@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "filing-evidence-tools"
+version = "0.1.0"
+description = "Offline evidence qualification, selective replay, and recoverable publication."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+filing-evidence = "filing_evidence.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["filing_evidence*"]
